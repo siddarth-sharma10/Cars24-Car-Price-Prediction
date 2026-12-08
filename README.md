@@ -70,18 +70,7 @@ Depreciation guide expander
 Cars24 Assured toggle
 
 
-🚀 How to Run
-Step 1 — Clone the repository
-bashgit clone https://github.com/yourusername/cars24-price-prediction.git
-cd cars24-price-prediction
-Step 2 — Install dependencies
-bashpip install -r requirements.txt
-Step 3 — Train and save the model (run once)
-bashpython train_and_save.py
-This generates xgb_model.pkl and model_columns.pkl
-Step 4 — Run the web app
-bashstreamlit run app.py
-App opens at http://localhost:8501
+
 
 📦 Requirements
 streamlit
